@@ -1,7 +1,7 @@
 ```
 Author: thuelund
 Branch: example-task
-Commit: 103885d4370ddf771011aa7a64be7fd8fbc0963e
+Commit: a2274dd4674d05dca2f90653189fced5ae14799d
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -18,7 +18,6 @@ Commit: 103885d4370ddf771011aa7a64be7fd8fbc0963e
 
 **`stderr`**
 ```apiblueprint
-./hello.cpp:3:  Missing space before {  [whitespace/braces] [5]
 ./hello.cpp:6:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
 
 ```
@@ -26,9 +25,8 @@ Commit: 103885d4370ddf771011aa7a64be7fd8fbc0963e
 **`stdout`**
 ```
 Done processing ./hello.cpp
-Category 'whitespace/braces' errors found: 1
 Category 'whitespace/ending_newline' errors found: 1
-Total errors found: 2
+Total errors found: 1
 
 ```
 
